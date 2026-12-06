@@ -383,6 +383,9 @@ let latestText = "";
 
 let wrongQuestions = [];
 
+// 判定後の英文読み上げ回数（10回に1回だけ声かけ音声を出す）
+let imitationVoiceCount = 0;
+
 
 // 現在、音声認識を続けたい状態かどうか
 let shouldListen = false;
@@ -891,39 +894,34 @@ function showQuestion(){
   正解英文を読み上げる
 */
 
-function speakAnswer(message){
+function speakAnswer(message, countForReminder = false){
 
   const synth =
     window.speechSynthesis;
 
-
-  /*
-    現在選択されている
-    音声スピードを取得
-  */
-
   const rate =
     getSpeechRate();
 
-
-  /*
-    すでに読み上げ中なら一度停止
-  */
-
   synth.cancel();
-
 
   const utterance =
     new SpeechSynthesisUtterance(message);
 
-
   utterance.lang = "en-US";
-
   utterance.rate = rate;
 
-  // 英文の読み上げが終わったら、毎回まねを促す
+  // 英文の読み上げ後は毎回画面表示。
+  // 判定後の読み上げだけ数え、10回に1回だけ日本語音声を出す。
   utterance.onend = function(){
-    showImitationPrompt();
+
+    if(countForReminder){
+      imitationVoiceCount++;
+    }
+
+    showImitationPrompt(
+      countForReminder && imitationVoiceCount % 10 === 0
+    );
+
   };
 
   synth.speak(utterance);
@@ -932,12 +930,28 @@ function speakAnswer(message){
 
 
 /*
-  英文のあとに、画面下部と日本語音声でまねを促す
+  英文のあとに画面下部でまねを促す。
+  音声は10回に1回だけ出す。
 */
-function showImitationPrompt(){
+function showImitationPrompt(playVoice){
 
   const prompt = document.getElementById("imitationPrompt");
   prompt.style.display = "block";
+
+  if(window.imitationPromptTimeout){
+    clearTimeout(window.imitationPromptTimeout);
+  }
+
+  // 画面表示は毎回3秒間
+  window.imitationPromptTimeout = setTimeout(function(){
+    prompt.style.display = "none";
+    window.imitationPromptTimeout = null;
+  }, 3000);
+
+  // 10回に1回以外は画面表示だけ
+  if(!playVoice){
+    return;
+  }
 
   const reminder = new SpeechSynthesisUtterance(
     "声に出してまねしよう！"
@@ -945,18 +959,6 @@ function showImitationPrompt(){
 
   reminder.lang = "ja-JP";
   reminder.rate = 1.05;
-
-  reminder.onend = function(){
-    setTimeout(function(){
-      prompt.style.display = "none";
-    }, 1500);
-  };
-
-  reminder.onerror = function(){
-    setTimeout(function(){
-      prompt.style.display = "none";
-    }, 3000);
-  };
 
   window.speechSynthesis.speak(reminder);
 
@@ -1100,7 +1102,8 @@ function judge(){
 
 
     speakAnswer(
-      currentData[current].en
+      currentData[current].en,
+      true
     );
 
   }
@@ -1133,7 +1136,8 @@ function judge(){
 
 
     speakAnswer(
-      currentData[current].en
+      currentData[current].en,
+      true
     );
 
   }
