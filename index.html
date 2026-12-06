@@ -1,5 +1,5 @@
-
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
@@ -12,13 +12,17 @@
 body{
   font-family:sans-serif;
   text-align:center;
+
   min-height:100vh;
+
   display:flex;
   flex-direction:column;
   justify-content:center;
+
   padding:20px;
   box-sizing:border-box;
 }
+
 
 /* 最初の準備画面 */
 
@@ -70,21 +74,6 @@ body{
   display:none;
 }
 
-/* 音声まねの注意表示 */
-
-#imitationWarning{
-  display:none;
-  max-width:900px;
-  margin:0 auto 25px auto;
-  padding:18px 24px;
-  background:#fff2cc;
-  border:3px solid #e69138;
-  border-radius:15px;
-  color:#b45f06;
-  font-size:30px;
-  font-weight:bold;
-  line-height:1.4;
-}
 
 /* ユニット選択 */
 
@@ -95,6 +84,7 @@ body{
   display:block;
   margin:0 auto 15px auto;
 }
+
 
 /* 音声スピード */
 
@@ -117,6 +107,7 @@ body{
   display:inline;
 }
 
+
 /* 日本語問題 */
 
 #ja{
@@ -126,6 +117,7 @@ body{
   line-height:1.4;
 }
 
+
 /* 正解英文 */
 
 #answer{
@@ -134,6 +126,7 @@ body{
   color:blue;
   line-height:1.4;
 }
+
 
 input{
   width:90%;
@@ -145,6 +138,7 @@ input{
   text-align:center;
 }
 
+
 .button-area{
   display:flex;
   flex-direction:column;
@@ -152,6 +146,7 @@ input{
   gap:25px;
   margin-top:20px;
 }
+
 
 button{
   width:280px;
@@ -161,10 +156,34 @@ button{
   cursor:pointer;
 }
 
+
 #result{
   margin-top:25px;
   font-size:28px;
   white-space:pre-line;
+}
+
+/* 音声まねの声かけ：画面下部に固定 */
+#imitationPrompt{
+  display:none;
+  position:fixed;
+  left:50%;
+  bottom:16px;
+  transform:translateX(-50%);
+  width:calc(100% - 32px);
+  max-width:760px;
+  box-sizing:border-box;
+  padding:16px 12px;
+  border:3px solid #e69138;
+  border-radius:16px;
+  background:#fff2cc;
+  color:#9a5700;
+  font-size:28px;
+  font-weight:bold;
+  line-height:1.35;
+  z-index:9999;
+  box-shadow:0 4px 16px rgba(0,0,0,0.22);
+  pointer-events:none;
 }
 
 @media (max-width:600px){
@@ -181,11 +200,6 @@ button{
 
   #setupStatus{
     font-size:19px;
-  }
-
-  #imitationWarning{
-    font-size:23px;
-    padding:14px 10px;
   }
 
   #unitSelect{
@@ -223,6 +237,12 @@ button{
     font-size:20px;
   }
 
+  #imitationPrompt{
+    font-size:23px;
+    bottom:10px;
+    padding:14px 8px;
+  }
+
 }
 
 </style>
@@ -239,25 +259,25 @@ button{
     準備
   </div>
 
-  <button
-   id="voiceCheckButton"
-   class="setupButton"
-   onclick="checkVoice()">
-  音声を確認 </button>
+<button
+ id="voiceCheckButton"
+ class="setupButton"
+ onclick="checkVoice()">
+音声を確認 </button>
 
-  <button
-   id="micButton"
-   class="setupButton"
-   onclick="allowMicrophone()"
-   style="display:none;">
-  マイクを許可 </button>
+<button
+ id="micButton"
+ class="setupButton"
+ onclick="allowMicrophone()"
+ style="display:none;">
+マイクを許可 </button>
 
-  <button
-   id="startPracticeButton"
-   class="setupButton"
-   onclick="startPractice()"
-   style="display:none;">
-  練習を始める </button>
+<button
+ id="startPracticeButton"
+ class="setupButton"
+ onclick="startPractice()"
+ style="display:none;">
+練習を始める </button>
 
   <div id="setupStatus"></div>
 
@@ -267,57 +287,56 @@ button{
 
 <div id="practiceArea">
 
-  <div id="imitationWarning">
-    音声のまねをしっかりしましょう！！
-  </div>
-
   <select id="unitSelect" onchange="changeUnit()">
 
-    <option value="all">全部</option>
 
-    <option value="肯定文第三文型">肯定文第三文型</option>
+<option value="all">全部</option>
 
-    <option value="疑問文第三文型">疑問文第三文型</option>
+<option value="肯定文第三文型">肯定文第三文型</option>
 
-    <option value="命令文第三文型">命令文第三文型</option>
+<option value="疑問文第三文型">疑問文第三文型</option>
 
-    <option value="疑問詞③">疑問詞③</option>
-    <option value="肯定文">肯定文</option>
+<option value="命令文第三文型">命令文第三文型</option>
+
+<option value="疑問詞③">疑問詞③</option>
+<option value="肯定文">肯定文</option>
     <option value="肯定文">命令文</option>
     <option value="肯定文">否定文</option>
     <option value="肯定文">疑問文</option>
 
-    <option value="主語＋be動詞＋名詞肯定文">主語＋be動詞＋名詞肯定文</option>
-    <option value="主語＋be動詞＋名詞否定文">主語＋be動詞＋名詞否定文</option>
+<option value="主語＋be動詞＋名詞肯定文">主語＋be動詞＋名詞肯定文</option>
+<option value="主語＋be動詞＋名詞否定文">主語＋be動詞＋名詞否定文</option>
     <option value="主語＋be動詞＋名詞疑問文">主語＋be動詞＋名詞疑問文</option>
     <option value="主語＋be動詞＋形容詞肯定文">主語＋be動詞＋形容詞肯定文</option>
-    <option value="主語＋be動詞＋形容詞疑問文">主語＋be動詞＋形容詞疑問文</option>
-    <option value="主語＋be動詞＋形容詞否定文">主語＋be動詞＋形容詞否定文</option>
-
+      <option value="主語＋be動詞＋形容詞疑問文">主語＋be動詞＋形容詞疑問文</option>
+      <option value="主語＋be動詞＋形容詞否定文">主語＋be動詞＋形容詞否定文</option>
+    
   </select>
 
   <!-- 音声スピード選択 -->
 
   <div id="speedArea">
 
-    音声スピード：
 
-    <label>
-      <input
-        type="radio"
-        name="speechSpeed"
-        value="1.0"
-        checked>
-      ナチュラル
-    </label>
+音声スピード：
 
-    <label>
-      <input
-        type="radio"
-        name="speechSpeed"
-        value="0.75">
-      ゆっくり
-    </label>
+<label>
+  <input
+    type="radio"
+    name="speechSpeed"
+    value="1.0"
+    checked>
+  ナチュラル
+</label>
+
+<label>
+  <input
+    type="radio"
+    name="speechSpeed"
+    value="0.75">
+  ゆっくり
+</label>
+
 
   </div>
 
@@ -327,19 +346,24 @@ button{
 
   <div id="answer"></div>
 
-  <input
-    id="voiceText"
-    type="text"
-    placeholder="ここに認識結果が表示されます"
-  >
+  <div id="imitationPrompt">声に出してまねしよう！</div>
+
+<input
+id="voiceText"
+type="text"
+placeholder="ここに認識結果が表示されます"
+
+>
 
   <div class="button-area">
 
-    <button onclick="stop()">判定</button>
 
-    <button onclick="nextQuestion()">真似をしたら次の問題へ</button>
+<button onclick="stop()">判定</button>
 
-    <button onclick="repeatAudio()">もう一回聞く</button>
+<button onclick="nextQuestion()">真似をしたら次の問題へ</button>
+
+<button onclick="repeatAudio()">もう一回聞く</button>
+
 
   </div>
 
@@ -358,11 +382,6 @@ let speech = null;
 let latestText = "";
 
 let wrongQuestions = [];
-
-
-// 音声まねの警告タイマー
-let imitationReminderInterval = null;
-let imitationWarningTimeout = null;
 
 
 // 現在、音声認識を続けたい状態かどうか
@@ -389,6 +408,7 @@ let microphoneReady = false;
 let voiceReady = false;
 
 
+
 function normalize(text){
 
   return text
@@ -397,6 +417,7 @@ function normalize(text){
     .trim();
 
 }
+
 
 
 /*
@@ -410,18 +431,24 @@ function getSpeechRate(){
       'input[name="speechSpeed"]:checked'
     );
 
+
   if(selected){
+
     return parseFloat(selected.value);
+
   }
+
 
   return 1.0;
 
 }
 
 
+
 const SpeechRecognition =
   window.SpeechRecognition ||
   window.webkitSpeechRecognition;
+
 
 
 if(SpeechRecognition){
@@ -435,6 +462,7 @@ if(SpeechRecognition){
   speech.interimResults = false;
 
 
+
   /*
     音声認識スタート
   */
@@ -445,6 +473,7 @@ if(SpeechRecognition){
 
     isStarting = false;
 
+
     /*
       最初の「マイクを許可」で
       音声認識が開始された場合
@@ -454,13 +483,16 @@ if(SpeechRecognition){
 
       microphoneReady = true;
 
+
       document.getElementById(
         "micButton"
       ).style.display = "none";
 
+
       document.getElementById(
         "startPracticeButton"
       ).style.display = "block";
+
 
       document.getElementById(
         "setupStatus"
@@ -472,6 +504,7 @@ if(SpeechRecognition){
   };
 
 
+
   /*
     音声を認識したとき
   */
@@ -481,11 +514,13 @@ if(SpeechRecognition){
     latestText =
       e.results[e.results.length - 1][0].transcript;
 
+
     document.getElementById(
       "voiceText"
     ).value = latestText;
 
   };
+
 
 
   /*
@@ -497,6 +532,7 @@ if(SpeechRecognition){
     console.log("音声認識終了");
 
     isStarting = false;
+
 
     /*
       判定待ちなら判定する
@@ -511,6 +547,7 @@ if(SpeechRecognition){
       return;
 
     }
+
 
     /*
       練習中なら自動的に再開
@@ -529,6 +566,7 @@ if(SpeechRecognition){
   };
 
 
+
   /*
     音声認識エラー
   */
@@ -541,6 +579,7 @@ if(SpeechRecognition){
     );
 
     isStarting = false;
+
 
     /*
       マイク許可前のエラー
@@ -557,10 +596,12 @@ if(SpeechRecognition){
           "micButton"
         ).disabled = false;
 
+
         document.getElementById(
           "setupStatus"
         ).innerText =
           "マイクが許可されませんでした。\nChromeのマイク設定を確認してください。";
+
 
         return;
 
@@ -568,13 +609,17 @@ if(SpeechRecognition){
 
     }
 
+
     /*
       無音は特に表示しない
     */
 
     if(event.error === "no-speech"){
+
       return;
+
     }
+
 
     /*
       マイク使用不可
@@ -587,15 +632,18 @@ if(SpeechRecognition){
 
       shouldListen = false;
 
+
       document.getElementById(
         "result"
       ).innerText =
         "マイクが使えません。\n" +
         "設定＞アプリ＞Chrome＞マイク「許可」にしてください。";
 
+
       return;
 
     }
+
 
     if(!isJudging){
 
@@ -608,6 +656,7 @@ if(SpeechRecognition){
 
   };
 
+
 }else{
 
   alert(
@@ -615,6 +664,7 @@ if(SpeechRecognition){
   );
 
 }
+
 
 
 /*
@@ -628,21 +678,26 @@ function checkVoice(){
       "voiceCheckButton"
     );
 
+
   const status =
     document.getElementById(
       "setupStatus"
     );
+
 
   button.disabled = true;
 
   button.innerText =
     "音声を確認しています";
 
+
   status.innerText =
     "少しお待ちください。";
 
+
   const synth =
     window.speechSynthesis;
+
 
   /*
     ここでは今まで成功した
@@ -651,29 +706,36 @@ function checkVoice(){
 
   synth.cancel();
 
+
   const utterance =
     new SpeechSynthesisUtterance(
       "Hello."
     );
 
+
   utterance.lang = "en-US";
 
   utterance.rate = 1.0;
+
 
   utterance.onend = function(){
 
     voiceReady = true;
 
+
     button.style.display = "none";
+
 
     document.getElementById(
       "micButton"
     ).style.display = "block";
 
+
     status.innerText =
       "音声の確認ができました。\n次に「マイクを許可」を押してください。";
 
   };
+
 
   utterance.onerror = function(){
 
@@ -682,14 +744,17 @@ function checkVoice(){
     button.innerText =
       "音声を確認";
 
+
     status.innerText =
       "音声を確認できませんでした。\nもう一度押してください。";
 
   };
 
+
   synth.speak(utterance);
 
 }
+
 
 
 /*
@@ -699,24 +764,33 @@ function checkVoice(){
 function allowMicrophone(){
 
   if(!speech){
+
     return;
+
   }
 
+
   if(!voiceReady){
+
     return;
+
   }
+
 
   const button =
     document.getElementById(
       "micButton"
     );
 
+
   button.disabled = true;
+
 
   document.getElementById(
     "setupStatus"
   ).innerText =
     "マイクを準備しています。";
+
 
   /*
     ここが今回の重要な修正。
@@ -735,94 +809,11 @@ function allowMicrophone(){
 
   latestText = "";
 
+
   startRecognition();
 
 }
 
-
-/*
-  音声まねの警告を表示する
-*/
-
-function showImitationWarning(){
-
-  const warning =
-    document.getElementById(
-      "imitationWarning"
-    );
-
-  warning.style.display = "block";
-
-  // 前の表示タイマーが残っていたら解除
-  if(imitationWarningTimeout){
-    clearTimeout(imitationWarningTimeout);
-  }
-
-  // 5秒後に警告を消す
-  imitationWarningTimeout = setTimeout(function(){
-
-    warning.style.display = "none";
-
-    imitationWarningTimeout = null;
-
-  },5000);
-
-}
-
-
-/*
-  1分ごとの警告を開始する
-*/
-
-function startImitationReminder(){
-
-  stopImitationReminder();
-
-  // 練習開始直後にも警告を表示
-  showImitationWarning();
-
-  // その後は1分ごとに表示
-  imitationReminderInterval = setInterval(function(){
-
-    showImitationWarning();
-
-  },60000);
-
-}
-
-
-/*
-  警告タイマーを停止する
-*/
-
-function stopImitationReminder(){
-
-  if(imitationReminderInterval){
-
-    clearInterval(imitationReminderInterval);
-
-    imitationReminderInterval = null;
-
-  }
-
-  if(imitationWarningTimeout){
-
-    clearTimeout(imitationWarningTimeout);
-
-    imitationWarningTimeout = null;
-
-  }
-
-  const warning =
-    document.getElementById(
-      "imitationWarning"
-    );
-
-  if(warning){
-    warning.style.display = "none";
-  }
-
-}
 
 
 /*
@@ -832,20 +823,20 @@ function stopImitationReminder(){
 function startPractice(){
 
   if(!microphoneReady){
+
     return;
+
   }
+
 
   document.getElementById(
     "setupArea"
   ).style.display = "none";
 
+
   document.getElementById(
     "practiceArea"
   ).style.display = "block";
-
-
-  // 音声まねの警告を開始
-  startImitationReminder();
 
 
   /*
@@ -861,9 +852,11 @@ function startPractice(){
 
   latestText = "";
 
+
   showQuestion();
 
 }
+
 
 
 /*
@@ -875,18 +868,23 @@ function showQuestion(){
   document.getElementById("ja").innerText =
     currentData[current].ja;
 
+
   document.getElementById("answer").innerText =
     "";
+
 
   document.getElementById("result").innerText =
     "";
 
+
   document.getElementById("voiceText").value =
     "";
+
 
   latestText = "";
 
 }
+
 
 
 /*
@@ -898,6 +896,7 @@ function speakAnswer(message){
   const synth =
     window.speechSynthesis;
 
+
   /*
     現在選択されている
     音声スピードを取得
@@ -906,22 +905,71 @@ function speakAnswer(message){
   const rate =
     getSpeechRate();
 
+
   /*
     すでに読み上げ中なら一度停止
   */
 
   synth.cancel();
 
+
   const utterance =
     new SpeechSynthesisUtterance(message);
+
 
   utterance.lang = "en-US";
 
   utterance.rate = rate;
 
+  // 英文の読み上げが終わったら、毎回まねを促す
+  utterance.onend = function(){
+    showImitationPrompt();
+  };
+
   synth.speak(utterance);
 
 }
+
+
+/*
+  英文のあとに、画面下部と日本語音声でまねを促す
+*/
+function showImitationPrompt(){
+
+  const prompt = document.getElementById("imitationPrompt");
+  prompt.style.display = "block";
+
+  const reminder = new SpeechSynthesisUtterance(
+    "声に出してまねしよう！"
+  );
+
+  reminder.lang = "ja-JP";
+  reminder.rate = 1.05;
+
+  reminder.onend = function(){
+    setTimeout(function(){
+      prompt.style.display = "none";
+    }, 1500);
+  };
+
+  reminder.onerror = function(){
+    setTimeout(function(){
+      prompt.style.display = "none";
+    }, 3000);
+  };
+
+  window.speechSynthesis.speak(reminder);
+
+}
+
+
+function hideImitationPrompt(){
+  const prompt = document.getElementById("imitationPrompt");
+  if(prompt){
+    prompt.style.display = "none";
+  }
+}
+
 
 
 /*
@@ -931,22 +979,35 @@ function speakAnswer(message){
 function startRecognition(){
 
   if(!speech){
+
     return;
+
   }
+
 
   if(!shouldListen){
+
     return;
+
   }
+
 
   if(isJudging){
+
     return;
+
   }
+
 
   if(isStarting){
+
     return;
+
   }
 
+
   isStarting = true;
+
 
   try{
 
@@ -959,7 +1020,9 @@ function startRecognition(){
       error
     );
 
+
     isStarting = false;
+
 
     if(shouldListen && !isJudging){
 
@@ -976,6 +1039,7 @@ function startRecognition(){
 }
 
 
+
 /*
   「判定」ボタン
 */
@@ -987,6 +1051,7 @@ function stop(){
   isJudging = true;
 
   judgePending = true;
+
 
   if(speech){
 
@@ -1005,6 +1070,7 @@ function stop(){
 }
 
 
+
 /*
   実際の判定
 */
@@ -1014,8 +1080,10 @@ function judge(){
   const user =
     normalize(latestText);
 
+
   const correct =
     normalize(currentData[current].en);
+
 
   if(user === correct){
 
@@ -1024,10 +1092,12 @@ function judge(){
     ).innerText =
       "◎ 正解！";
 
+
     document.getElementById(
       "answer"
     ).innerText =
       currentData[current].en;
+
 
     speakAnswer(
       currentData[current].en
@@ -1042,10 +1112,12 @@ function judge(){
     ).innerText =
       "❌ ちがいます";
 
+
     document.getElementById(
       "answer"
     ).innerText =
       currentData[current].en;
+
 
     if(
       !wrongQuestions.includes(
@@ -1059,6 +1131,7 @@ function judge(){
 
     }
 
+
     speakAnswer(
       currentData[current].en
     );
@@ -1068,6 +1141,7 @@ function judge(){
 }
 
 
+
 /*
   真似をしたら次の問題へ
 */
@@ -1075,12 +1149,15 @@ function judge(){
 function nextQuestion(){
 
   speechSynthesis.cancel();
+  hideImitationPrompt();
+
 
   judgePending = false;
 
   shouldListen = false;
 
   isJudging = false;
+
 
   if(speech){
 
@@ -1096,7 +1173,9 @@ function nextQuestion(){
 
   }
 
+
   current++;
+
 
   if(current >= currentData.length){
 
@@ -1105,9 +1184,11 @@ function nextQuestion(){
       currentData =
         [...wrongQuestions];
 
+
       wrongQuestions = [];
 
       current = 0;
+
 
       alert(
         "復習スタート！\n間違えた問題をもう一度やります。"
@@ -1117,51 +1198,59 @@ function nextQuestion(){
 
     else{
 
-      // 練習終了時に警告タイマーを停止
-      stopImitationReminder();
-
       alert("クリア！");
+
 
       current = 0;
 
       showQuestion();
 
+
       document.getElementById(
         "setupArea"
       ).style.display = "block";
+
 
       document.getElementById(
         "practiceArea"
       ).style.display = "none";
 
+
       document.getElementById(
         "voiceCheckButton"
       ).style.display = "block";
 
+
       document.getElementById(
         "voiceCheckButton"
       ).disabled = false;
+
 
       document.getElementById(
         "voiceCheckButton"
       ).innerText =
         "音声を確認";
 
+
       document.getElementById(
         "micButton"
       ).style.display = "none";
+
 
       document.getElementById(
         "startPracticeButton"
       ).style.display = "none";
 
+
       document.getElementById(
         "setupStatus"
       ).innerText = "";
 
+
       voiceReady = false;
 
       microphoneReady = false;
+
 
       return;
 
@@ -1169,7 +1258,9 @@ function nextQuestion(){
 
   }
 
+
   showQuestion();
+
 
   setTimeout(function(){
 
@@ -1182,6 +1273,7 @@ function nextQuestion(){
   },500);
 
 }
+
 
 
 /*
@@ -1197,17 +1289,21 @@ function repeatAudio(){
 }
 
 
+
 /*
   問題を切り替えたとき
 */
 
 function changeUnit(){
 
+  hideImitationPrompt();
+
   judgePending = false;
 
   shouldListen = false;
 
   isJudging = false;
+
 
   if(speech){
 
@@ -1223,10 +1319,12 @@ function changeUnit(){
 
   }
 
+
   const selected =
     document.getElementById(
       "unitSelect"
     ).value;
+
 
   if(selected === "all"){
 
@@ -1243,9 +1341,12 @@ function changeUnit(){
 
   }
 
+
   current = 0;
 
+
   showQuestion();
+
 
   /*
     ユニット変更後も
@@ -1263,6 +1364,7 @@ function changeUnit(){
   },500);
 
 }
+
 
 
 /*
