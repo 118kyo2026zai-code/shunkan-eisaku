@@ -262,9 +262,9 @@ const data = [
 {unit:"疑問詞③", ja:"あなたはどうやって学校に来ましたか？", en:"How did you come to school?"},
 {unit:"疑問詞③", ja:"あなたの身長はいくつですか。", en:"How tall are you? "},
 {unit:"疑問詞③", ja:"あなたはどれくらいダンスの練習をしますか（１回あたり）", en:"How long do you practice dancing?"},
-{unit:"疑問詞③", ja:"どれくらいの頻度でダンスの練習をしますか？", en:"How often do you practice dancing?"}
-    
-{unit:"疑問詞③", ja:"あなたはどこの出身ですか？", en:"Where are  you from?"}
+{unit:"疑問詞③", ja:"どれくらいの頻度でダンスの練習をしますか？", en:"How often do you practice dancing?"},
+
+{unit:"疑問詞③", ja:"あなたはどこの出身ですか？", en:"Where are you from?"},
 {unit:"疑問詞③", ja:"トイレはどこにありますか。", en:"Where is the restroom?"},
 {unit:"疑問詞③", ja:"今日はどこで給食をたべますか？", en:"Where do you eat schoollunch today?"},
 {unit:"疑問詞③", ja:"何故、彼は忙しいのですか。", en:"Why is he busy?"},
