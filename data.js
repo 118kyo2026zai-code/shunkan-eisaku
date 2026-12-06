@@ -204,41 +204,74 @@ const data = [
 {unit:"命令文第三文型",ja:"アイスクリームを買って！",en:"Buy some ice cream!"},
 {unit:"命令文第三文型",ja:"プレゼントをあげて！",en:"Give a present!"},
 {unit:"命令文第三文型",ja:"英語を学んで！",en:"Learn English!"},
-{unit:"命令文第三文型",ja:"お菓子を分けて！",en:"Share the snacks!"},
+{unit:"命令文第三文型",ja:"お菓子を分けて！",en:"Share the snacks!"},   
 
-   
-{unit:"命令文第三文型",ja:"泣いて！",en:"Cry!"},
+{unit:"命令文第三文型",ja:"自転車に乗って！",en:"Ride a bike!"},
+{unit:"命令文第三文型",ja:"木に登って！",en:"Climb the tree!"},
+{unit:"命令文第三文型",ja:"家を建てて！",en:"Build a house!"},
+{unit:"命令文第三文型",ja:"穴を掘って！",en:"Dig a hole!"},
+{unit:"命令文第三文型",ja:"絵を描いて！",en:"Draw a picture!"},
+{unit:"命令文第三文型",ja:"本を閉じて！",en:"Close the book!"},
+{unit:"命令文第三文型",ja:"おもちゃを壊して！",en:"Break the toy!"},
+{unit:"命令文第三文型",ja:"それを忘れて！",en:"Forget it!"},
+{unit:"命令文第三文型",ja:"その本を運んで！",en:"Carry the book!"},
+{unit:"命令文第三文型",ja:"シャツを着て！",en:"Wear a shirt!"},
+{unit:"命令文第三文型",ja:"ボールを投げて！",en:"Throw the ball!"},
+{unit:"命令文第三文型",ja:"リンゴを切って！",en:"Cut the apple!"},
+{unit:"命令文第三文型",ja:"本を探して！",en:"search the book!"},
+{unit:"命令文第三文型",ja:"それを隠して！",en:"Hide it!"},
+{unit:"命令文第三文型",ja:"おもちゃを修理して！",en:"Fix the toy!"},
+{unit:"命令文第三文型",ja:"プレゼントを渡して！",en:"Pass the present!"},
+{unit:"命令文第三文型",ja:"カードを集めて！",en:"Collect the cards!"},
+{unit:"命令文第三文型",ja:"本を選んで！",en:"Choose a book!"},
+{unit:"命令文第三文型",ja:"子どもを持ち上げて！",en:"Lift the child!"},
+{unit:"命令文第三文型",ja:"それを引っ張って！",en:"Pull it!"},
+{unit:"命令文第三文型",ja:"あなたの机をここに持ってきて！",en:"Bring your desk here!"},
+
+
+
 
     /*命令文*/
 {unit:"命令文",ja:"待って！",en:"Wait!"},
-
 {unit:"命令文",ja:"泳いで！",en:"Swim!"},
-
 {unit:"命令文",ja:"歩いて！",en:"Walk!"},
 {unit:"命令文",ja:"走って！",en:"Run!"},
 {unit:"命令文",ja:"働いて！",en:"Work!"},
 {unit:"命令文",ja:"眠って！",en:"Sleep!"},
 {unit:"命令文",ja:"起きて！",en:"Get up!"},
 {unit:"命令文",ja:"目覚めて！",en:"Wake up!"},
-
+{unit:"命令文",ja:"飛んで！",en:"Fly!"},
+{unit:"命令文",ja:"運転して！",en:"Drive!"},
+{unit:"命令文",ja:"泣いて！",en:"Cry!"},
 
     /*疑問詞③*/
-{unit:"疑問詞③", ja:"あなたはどの教科が好きですか。", en:"What subject do you like?"},
-{unit:"疑問詞③", ja:"あなたは何歳ですか。12才です。", en:"How old are you? I'm twelve."},
-{unit:"疑問詞③", ja:"あなたは普段、放課後にどんなスポーツをしますか。", en:"What sports do you usually do after school?"},
-{unit:"疑問詞③", ja:"けんの身長はいくつですか。彼は160cmです。", en:"How tall is Ken? He is 160 centimeters tall."},
-{unit:"疑問詞③", ja:"この橋はどのくらいの長さですか。それは10メートルです。", en:"How long is this bridge? It's ten meters long."},
-{unit:"疑問詞③", ja:"どの本が面白いですか。", en:"Which book is interesting?"},
+
+{unit:"疑問詞③", ja:"何時に昨夜 寝ましたか", en:"What time did you go to bed last night?"},
+{unit:"疑問詞③", ja:"今朝、何時に起きましたか", en:"What　time did you get up, this morning? "},
+
+{unit:"疑問詞③", ja:"あなたは何の教科が好きですか。", en:"What subject do you like?"},
+{unit:"疑問詞③", ja:"あなたは何の食べ物が好きですか。", en:"What food do you like?"},  
+ {unit:"疑問詞③", ja:"あなたは何のアニメが好きですか。", en:"What anime do you like?"},     
+{unit:"疑問詞③", ja:"あなたはどんな音楽が好きですか。", en:"What kind of music do you like?"},
+{unit:"疑問詞③", ja:"あなたは普段、どんなスポーツをしますか。", en:"What sports do you  do ?"},
+{unit:"疑問詞③", ja:"今日は何曜日ですか。", en:"What day is it today? "},
+{unit:"疑問詞③", ja:"趣味は何ですか", en:"What is your hobby?"},
+    
+{unit:"疑問詞③", ja:"あなたは何歳ですか。", en:"How old are you? "},
+{unit:"疑問詞③", ja:"あなたのシャツはいくらですか。", en:"How much was your shirt ? "},    
+{unit:"疑問詞③", ja:"あなたはどうやって学校に来ましたか？", en:"How did you come to school?"},
+{unit:"疑問詞③", ja:"あなたの身長はいくつですか。", en:"How tall are you? "},
+{unit:"疑問詞③", ja:"あなたはどれくらいダンスの練習をしますか（１回あたり）", en:"How long do you practice dancing?"},
+{unit:"疑問詞③", ja:"どれくらいの頻度でダンスの練習をしますか？", en:"How often do you practice dancing?"}
+    
+{unit:"疑問詞③", ja:"あなたはどこの出身ですか？", en:"Where are  you from?"}
 {unit:"疑問詞③", ja:"トイレはどこにありますか。", en:"Where is the restroom?"},
-{unit:"疑問詞③", ja:"今日は何曜日ですか。木曜日です。", en:"What day is it today? It's Thursday."},
+{unit:"疑問詞③", ja:"今日はどこで給食をたべますか？", en:"Where do you eat schoollunch today?"},
 {unit:"疑問詞③", ja:"何故、彼は忙しいのですか。", en:"Why is he busy?"},
 {unit:"疑問詞③", ja:"家では英語と日本語、どちらを話しますか。", en:"Which do you speak at home, English or Japanese?"},
-{unit:"疑問詞③", ja:"彼はどうやってそこに行きますか。", en:"How does he go there?"},
-{unit:"疑問詞③", ja:"彼はバスでそこへ行きます。", en:"He goes there by bus."},
-{unit:"疑問詞③", ja:"彼女はどんな音楽が好きですか。", en:"What kind of music does she like?"},
-{unit:"疑問詞③", ja:"授業はいつ始まりますか。9時です。", en:"When does the class begin? At nine."},
-{unit:"疑問詞③", ja:"箱の中に何がありますか。", en:"What is in the box?"},
-{unit:"疑問詞③", ja:"誰が速く走りますか。", en:"Who runs fast?"}
+
+
+
 ,
      /*主語＋be動詞＋名詞肯定文*/
 {unit:"主語＋be動詞＋名詞肯定文",ja:"僕は大輝です",en:"I am Taiki."},
