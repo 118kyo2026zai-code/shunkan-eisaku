@@ -62,6 +62,32 @@ const data = [
 {unit:"肯定文第三文型",ja:"私はお菓子を分けます。",en:"I share snacks."},
 {unit:"肯定文第三文型",ja:"私は自転車が欲しいです。",en:"I want a bike."},
 
+    /*肯定文第三文型*/
+{unit:"肯定文第三文型",ja:"私は自転車に乗ります。",en:"I ride a bike."},
+{unit:"肯定文第三文型",ja:"私は木に登ります。",en:"I climb the tree."},
+{unit:"肯定文第三文型",ja:"私は家を建てます。",en:"I build a house."},
+{unit:"肯定文第三文型",ja:"私は穴を掘ります。",en:"I dig a hole."},
+{unit:"肯定文第三文型",ja:"私は絵を描きます。",en:"I draw a picture."},
+{unit:"肯定文第三文型",ja:"私は本を閉じます。",en:"I close the book."},
+{unit:"肯定文第三文型",ja:"私はおもちゃを壊します。",en:"I break the toy."},
+{unit:"肯定文第三文型",ja:"私はそれを忘れます。",en:"I forget it."},
+{unit:"肯定文第三文型",ja:"私はその本を運びます。",en:"I carry the book."},
+{unit:"肯定文第三文型",ja:"私はシャツを着ます。",en:"I wear a shirt."},
+{unit:"肯定文第三文型",ja:"私はボールを投げます。",en:"I throw the ball."},
+{unit:"肯定文第三文型",ja:"私はリンゴを切ります。",en:"I cut the apple."},
+{unit:"肯定文第三文型",ja:"私は本を探します。",en:"I search the book."},
+{unit:"肯定文第三文型",ja:"私はそれを隠します。",en:"I hide it."},
+{unit:"肯定文第三文型",ja:"私はおもちゃを修理します。",en:"I fix the toy."},
+{unit:"肯定文第三文型",ja:"私はプレゼントを渡します。",en:"I pass the present."},
+{unit:"肯定文第三文型",ja:"私はカードを集めます。",en:"I collect the cards."},
+{unit:"肯定文第三文型",ja:"私は本を選びます。",en:"I choose a book."},
+{unit:"肯定文第三文型",ja:"私は子どもを持ち上げます。",en:"I lift the child."},
+{unit:"肯定文第三文型",ja:"私はそれを引っ張ります。",en:"I pull it."},
+{unit:"肯定文第三文型",ja:"私はあなたの机をここに持ってきます。",en:"I bring your desk here."},
+
+
+
+
      /*肯定文*/
 
 {unit:"肯定文",ja:"私は友だちを待ちます。",en:"I wait for my friends."},
@@ -75,6 +101,8 @@ const data = [
 {unit:"肯定文",ja:"私は目覚めます。",en:"I wake up."},
 {unit:"肯定文",ja:"私はブレイキンを踊ります。",en:"I breakdance."},
 {unit:"肯定文",ja:"私は泣きます。",en:"I cry."},
+{unit:"肯定文",ja:"私は飛びます。",en:"I fly."},
+{unit:"肯定文",ja:"私は運転します。",en:"I drive."},
 
 
 /* 疑問文第三文型 */
