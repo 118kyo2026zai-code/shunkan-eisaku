@@ -272,7 +272,7 @@ const data = [
 
 
 
-,
+
      /*主語＋be動詞＋名詞肯定文*/
 {unit:"主語＋be動詞＋名詞肯定文",ja:"僕は大輝です",en:"I am Taiki."},
 {unit:"主語＋be動詞＋名詞肯定文",ja:"僕は学生です",en:"I am a student."},
