@@ -138,6 +138,29 @@ const data = [
 {unit:"疑問文第三文型",ja:"英語を学びますか？",en:"Do you learn English?"},
 {unit:"疑問文第三文型",ja:"絵に色を塗りますか？",en:"Do you paint pictures?"},
 
+{unit:"疑問文第三文型",ja:"自転車に乗りますか？",en:"Do you ride a bike?"},
+{unit:"疑問文第三文型",ja:"木に登りますか？",en:"Do you climb the tree?"},
+{unit:"疑問文第三文型",ja:"家を建てますか？",en:"Do you build a house?"},
+{unit:"疑問文第三文型",ja:"穴を掘りますか？",en:"Do you dig a hole?"},
+{unit:"疑問文第三文型",ja:"絵を描きますか？",en:"Do you draw a picture?"},
+{unit:"疑問文第三文型",ja:"本を閉じますか？",en:"Do you close the book?"},
+{unit:"疑問文第三文型",ja:"おもちゃを壊しますか？",en:"Do you break the toy?"},
+{unit:"疑問文第三文型",ja:"それを忘れますか？",en:"Do you forget it?"},
+{unit:"疑問文第三文型",ja:"その本を運びますか？",en:"Do you carry the book?"},
+{unit:"疑問文第三文型",ja:"シャツを着ますか？",en:"Do you wear a shirt?"},
+{unit:"疑問文第三文型",ja:"ボールを投げますか？",en:"Do you throw the ball?"},
+{unit:"疑問文第三文型",ja:"リンゴを切りますか？",en:"Do you cut the apple?"},
+{unit:"疑問文第三文型",ja:"本を探しますか？",en:"Do you serach the book?"},
+{unit:"疑問文第三文型",ja:"それを隠しますか？",en:"Do you hide it?"},
+{unit:"疑問文第三文型",ja:"おもちゃを修理しますか？",en:"Do you fix the toy?"},
+{unit:"疑問文第三文型",ja:"プレゼントを渡しますか？",en:"Do you pass the present?"},
+{unit:"疑問文第三文型",ja:"カードを集めますか？",en:"Do you collect the cards?"},
+{unit:"疑問文第三文型",ja:"本を選びますか？",en:"Do you choose a book?"},
+{unit:"疑問文第三文型",ja:"子どもを持ち上げますか？",en:"Do you lift the child?"},
+{unit:"疑問文第三文型",ja:"それを引っ張りますか？",en:"Do you pull it?"},
+{unit:"疑問文第三文型",ja:"あなたの机をここに持ってきますか？",en:"Do you bring your desk here?"},
+
+
      /*疑問文*/
 {unit:"疑問文",ja:"友だちを待ちますか？",en:"Do you wait for your friends?"},
 {unit:"疑問文",ja:"登山をしますか？",en:"Do you hike?"},
@@ -150,6 +173,9 @@ const data = [
 {unit:"疑問文",ja:"目覚めますか？",en:"Do you wake up?"},
 {unit:"疑問文",ja:"ブレイキンを踊りますか？",en:"Do you breakdance?"},
 {unit:"疑問文",ja:"泣きますか？",en:"Do you cry?"},
+{unit:"疑問文",ja:"飛びますか？",en:"Do you fly?"},
+{unit:"疑問文",ja:"運転しますか？",en:"Do you drive?"},
+
 
 
     /* 命令文第三文型 */
