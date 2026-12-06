@@ -62,7 +62,7 @@ const data = [
 {unit:"肯定文第三文型",ja:"私はお菓子を分けます。",en:"I share snacks."},
 {unit:"肯定文第三文型",ja:"私は自転車が欲しいです。",en:"I want a bike."},
 
-    /*肯定文第三文型*/
+    
 {unit:"肯定文第三文型",ja:"私は自転車に乗ります。",en:"I ride a bike."},
 {unit:"肯定文第三文型",ja:"私は木に登ります。",en:"I climb the tree."},
 {unit:"肯定文第三文型",ja:"私は家を建てます。",en:"I build a house."},
@@ -85,7 +85,19 @@ const data = [
 {unit:"肯定文第三文型",ja:"私はそれを引っ張ります。",en:"I pull it."},
 {unit:"肯定文第三文型",ja:"私はあなたの机をここに持ってきます。",en:"I bring your desk here."},
 
-
+{unit:"肯定文第三文型",ja:"私はボタンを押します。",en:"I push the button."},
+{unit:"肯定文第三文型",ja:"私は机に触ります。",en:"I touch the desk."},
+{unit:"肯定文第三文型",ja:"私はボールを持っています。",en:"I have a ball."},
+{unit:"肯定文第三文型",ja:"私は手を振ります。",en:"I wave my hand."},
+{unit:"肯定文第三文型",ja:"私はボールをけります。",en:"I kick the ball."},
+{unit:"肯定文第三文型",ja:"私はドアをたたきます。",en:"I hit the door."},
+{unit:"肯定文第三文型",ja:"私はパンをかみます。",en:"I bite the bread."},
+{unit:"肯定文第三文型",ja:"私は腕を曲げます。",en:"I bend my arm."},
+{unit:"肯定文第三文型",ja:"私は紙を破ります。",en:"I tear the paper."},
+{unit:"肯定文第三文型",ja:"私はそれを理解しています。",en:"I understand it."},
+{unit:"肯定文第三文型",ja:"私は電話を持っています。",en:"I have a phone."},
+{unit:"肯定文第三文型",ja:"私はチョコレートを買います。",en:"I buy some chocolate."},
+{unit:"肯定文",ja:"私は起きます。",en:"I wake up."},
 
 
      /*肯定文*/
@@ -94,8 +106,8 @@ const data = [
 {unit:"肯定文",ja:"私は登山をします。",en:"I go mountain climbing."},
 {unit:"肯定文",ja:"私は泳ぎます。",en:"I swim."},
 {unit:"肯定文",ja:"私は歩きます。",en:"I walk."},
-{unit:"肯定文",ja:"私は走ります。",en:"I run."},
 {unit:"肯定文",ja:"私は働きます。",en:"I work."},
+{unit:"肯定文",ja:"私は走ります。",en:"I run."},
 {unit:"肯定文",ja:"私は眠ります。",en:"I sleep."},
 {unit:"肯定文",ja:"私は起きます。",en:"I get up."},
 {unit:"肯定文",ja:"私は目覚めます。",en:"I wake up."},
@@ -188,6 +200,19 @@ const data = [
 {unit:"疑問文第三文型",ja:"それを引っ張りますか？",en:"Do you pull it?"},
 {unit:"疑問文第三文型",ja:"あなたの机をここに持ってきますか？",en:"Do you bring your desk here?"},
 
+{unit:"疑問文第三文型",ja:"あなたはボタンを押しますか。",en:"Do you push the button?"},
+{unit:"疑問文第三文型",ja:"あなたは机に触りますか。",en:"Do you touch the desk?"},
+{unit:"疑問文第三文型",ja:"あなたはボールを持っていますか。",en:"Do you have a ball?"},
+{unit:"疑問文第三文型",ja:"あなたは手を振りますか。",en:"Do you wave your hand?"},
+{unit:"疑問文第三文型",ja:"あなたはボールをけりますか。",en:"Do you kick the ball?"},
+{unit:"疑問文第三文型",ja:"あなたはドアをたたきますか。",en:"Do you hit the door?"},
+{unit:"疑問文第三文型",ja:"あなたはパンをかみますか。",en:"Do you bite the bread?"},
+{unit:"疑問文第三文型",ja:"あなたは腕を曲げますか。",en:"Do you bend your arm?"},
+{unit:"疑問文第三文型",ja:"あなたは紙を破りますか。",en:"Do you tear the paper?"},
+{unit:"疑問文第三文型",ja:"あなたはそれを理解していますか。",en:"Do you understand it?"},
+{unit:"疑問文第三文型",ja:"あなたは電話を持っていますか。",en:"Do you have a phone?"},
+{unit:"疑問文第三文型",ja:"あなたはチョコレートを買いますか。",en:"Do you buy some chocolate?"},
+
 
      /*疑問文*/
 {unit:"疑問文",ja:"友だちを待ちますか？",en:"Do you wait for your friends?"},
@@ -203,7 +228,7 @@ const data = [
 {unit:"疑問文",ja:"泣きますか？",en:"Do you cry?"},
 {unit:"疑問文",ja:"飛びますか？",en:"Do you fly?"},
 {unit:"疑問文",ja:"運転しますか？",en:"Do you drive?"},
-
+{unit:"疑問文",ja:"あなたは起きますか。",en:"Do you wake up?"},
 
 
     /* 命令文第三文型 */
@@ -282,6 +307,18 @@ const data = [
 {unit:"命令文第三文型",ja:"それを引っ張って！",en:"Pull it!"},
 {unit:"命令文第三文型",ja:"あなたの机をここに持ってきて！",en:"Bring your desk here!"},
 
+{unit:"命令文第三文型",ja:"ボタンを押して！",en:"Push the button!"},
+{unit:"命令文第三文型",ja:"机に触って！",en:"Touch the desk!"},
+{unit:"命令文第三文型",ja:"ボールを持って！",en:"Hold the ball!"},
+{unit:"命令文第三文型",ja:"手を振って！",en:"Wave your hand!"},
+{unit:"命令文第三文型",ja:"ボールをけって！",en:"Kick the ball!"},
+{unit:"命令文",ja:"ドアをたたいて！",en:"Hit the door!"},
+{unit:"命令文第三文型",ja:"腕をかんで！",en:"Bite your arm!"},
+{unit:"命令文第三文型",ja:"腕を曲げて！",en:"Bend your arm!"},
+{unit:"命令文第三文型",ja:"紙を破って！",en:"Tear the paper!"},
+{unit:"命令文第三文型",ja:"それを理解して！",en:"Understand it!"},
+{unit:"命令文第三文型",ja:"チョコレートを買って！",en:"Buy a chocolate!"},
+{unit:"命令文",ja:"起きて！",en:"Wake up!"},
 
 
 
