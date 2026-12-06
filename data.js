@@ -123,7 +123,7 @@ const data = [
 
 {unit:"疑問文第三文型",ja:"あなたは英語を教えますか？",en:"Do you teach English?"},
 
-{unit:"疑問文第三文型",ja:"あなたは宿題をしますか？",en:"Do yo do homework?"},
+{unit:"疑問文第三文型",ja:"あなたは宿題をしますか？",en:"Do you do your homework?"},
 
 {unit:"疑問文第三文型",ja:"私たちはあなたの友だちを助けますか？",en:"Do we help your friend?"},
 
