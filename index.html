@@ -933,6 +933,7 @@ function stop(){
 /*
   実際の判定
 */
+
 function judge(){
 
   const user =
@@ -941,7 +942,29 @@ function judge(){
   const correct =
     normalize(currentData[current].en);
 
-  if(user === correct){
+  // 通常形と省略形の両方を正解にする
+  const contractionPairs = [
+    [/\bi am\b/g, "i'm"],
+    [/\byou are\b/g, "you're"],
+    [/\bhe is\b/g, "he's"],
+    [/\bshe is\b/g, "she's"],
+    [/\bit is\b/g, "it's"],
+    [/\bwe are\b/g, "we're"],
+    [/\bthey are\b/g, "they're"]
+  ];
+
+  let isCorrect = (user === correct);
+
+  if(!isCorrect){
+    for(const [pattern, replacement] of contractionPairs){
+      if(user === correct.replace(pattern, replacement)){
+        isCorrect = true;
+        break;
+      }
+    }
+  }
+
+  if(isCorrect){
 
     document.getElementById(
       "result"
