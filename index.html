@@ -934,6 +934,7 @@ function stop(){
   実際の判定
 */
 
+
 function judge(){
 
   const user =
@@ -964,6 +965,16 @@ function judge(){
     }
   }
 
+  // 読み上げ用に省略形に変換
+  const audioAnswer = currentData[current].en
+    .replace(/\bI am\b/g, "I'm")
+    .replace(/\byou are\b/gi, "you're")
+    .replace(/\bhe is\b/gi, "he's")
+    .replace(/\bshe is\b/gi, "she's")
+    .replace(/\bit is\b/gi, "it's")
+    .replace(/\bwe are\b/gi, "we're")
+    .replace(/\bthey are\b/gi, "they're");
+
   if(isCorrect){
 
     document.getElementById(
@@ -977,7 +988,7 @@ function judge(){
       currentData[current].en;
 
     speakAnswer(
-      currentData[current].en,
+      audioAnswer,
       true
     );
 
@@ -1008,14 +1019,13 @@ function judge(){
     }
 
     speakAnswer(
-      currentData[current].en,
+      audioAnswer,
       true
     );
 
   }
 
 }
-
 
 /*
   まね→次へ
