@@ -362,9 +362,51 @@ const data = [
 {unit:"疑問詞③", ja:"家では英語と日本語、どちらを話しますか。", en:"Which do you speak at home, English or Japanese?"},
 
 
+    
+    /*肯定文〇〇したい*/
+{unit:"肯定文〇〇したい",ja:"私はハンバーガーを食べたいです。",en:"I want to eat a hamburger."},
+{unit:"肯定文〇〇したい",ja:"私は眠りたいです。",en:"I want to sleep."},
+{unit:"肯定文〇〇したい",ja:"私は遊びたいです。",en:"I want to play."},
+{unit:"肯定文〇〇したい",ja:"私はバドミントンをしたいです。",en:"I want to play badminton."},
+{unit:"肯定文〇〇したい",ja:"私はユーチューブを見たいです。",en:"I want to watch YouTube."},
 
+/*疑問文〇〇したいか？*/
+{unit:"疑問文〇〇したいか？",ja:"あなたはハンバーガーを食べたいですか。",en:"Do you want to eat a hamburger?"},
+{unit:"疑問文〇〇したいか？",ja:"あなたは眠りたいですか。",en:"Do you want to sleep?"},
+{unit:"疑問文〇〇したいか？",ja:"あなたは遊びたいですか。",en:"Do you want to play?"},
+{unit:"疑問文〇〇したいか？",ja:"あなたはバドミントンをしたいですか。",en:"Do you want to play badminton?"},
+{unit:"疑問文〇〇したいか？",ja:"あなたはユーチューブを見たいですか。",en:"Do you want to watch YouTube?"},
 
-     /*主語＋be動詞＋名詞肯定文*/
+/*否定文〇〇したくない*/
+{unit:"否定文〇〇したくない",ja:"私はハンバーガーを食べたくないです。",en:"I don't want to eat a hamburger."},
+{unit:"否定文〇〇したくない",ja:"私は眠りたくないです。",en:"I don't want to sleep."},
+{unit:"否定文〇〇したくない",ja:"私は遊びたくないです。",en:"I don't want to play."},
+{unit:"否定文〇〇したくない",ja:"私はバドミントンをしたくないです。",en:"I don't want to play badminton."},
+{unit:"否定文〇〇したくない",ja:"私はユーチューブを見たくないです。",en:"I don't want to watch YouTube."},
+ 
+    
+    /*肯定文〇〇できる*/
+{unit:"肯定文〇〇できる",ja:"私はブレイクダンスを踊ることができます。",en:"I can breakdance."},
+{unit:"肯定文〇〇できる",ja:"私は少しだけ英語を話すことができます。",en:"I can speak a little English."},
+{unit:"肯定文〇〇できる",ja:"私はサッカーをすることができます。",en:"I can play soccer."},
+{unit:"肯定文〇〇できる",ja:"私はカレーを作ることができます。",en:"I can cook curry."},
+{unit:"肯定文〇〇できる",ja:"私はバドミントンをすることができます。",en:"I can play badminton."},
+
+/*疑問文〇〇できるか？*/
+{unit:"疑問文〇〇できるか？",ja:"あなたはブレイクダンスを踊ることができますか。",en:"Can you breakdance?"},
+{unit:"疑問文〇〇できるか？",ja:"あなたは少しだけ英語を話すことができますか。",en:"Can you speak a little English?"},
+{unit:"疑問文〇〇できるか？",ja:"あなたはサッカーをすることができますか。",en:"Can you play soccer?"},
+{unit:"疑問文〇〇できるか？",ja:"あなたはカレーを作ることができますか。",en:"Can you cook curry?"},
+{unit:"疑問文〇〇できるか？",ja:"私はバドミントンをすることができますか。（してもいいですか）",en:"Can I play badminton?"},
+
+    /*否定文〇〇できない*/
+{unit:"否定文〇〇できない",ja:"私はブレイクダンスを踊ることができません。",en:"I can't breakdance."},
+{unit:"否定文〇〇できない",ja:"私は少しだけ英語を話すことができません。",en:"I can't speak a little English."},
+{unit:"否定文〇〇できない",ja:"私はサッカーをすることができません。",en:"I can't play soccer."},
+{unit:"否定文〇〇できない",ja:"私はカレーを作ることができません。",en:"I can't make curry."},
+{unit:"否定文〇〇できない",ja:"私はバドミントンをすることができません。",en:"I can't play badminton."},
+  
+    /*主語＋be動詞＋名詞肯定文*/
 {unit:"主語＋be動詞＋名詞肯定文",ja:"僕は大輝です",en:"I am Taiki."},
 {unit:"主語＋be動詞＋名詞肯定文",ja:"僕は学生です",en:"I am a student."},
 {unit:"主語＋be動詞＋名詞肯定文",ja:"私たちは学生です",en:"We are students."},
