@@ -273,7 +273,7 @@ const data = [
 {unit:"命令文第三文型",ja:"ミーティングを始めて！",en:"Begin the meeting!"},
 {unit:"命令文第三文型",ja:"ブレイキンを踊って！",en:"Do breaking!"},
 {unit:"命令文第三文型",ja:"歌を歌って！",en:"Sing a song!"},
-{unit:"命令文第三文型",ja:"色を塗って！",en:"Paint it!"},    
+{unit:"命令文第三文型",ja:"それに色を塗って！",en:"Paint it!"},    
 {unit:"命令文第三文型",ja:"新しいゲームを手に入れなさい！",en:"Get a new game!"},
 
 {unit:"命令文第三文型",ja:"アイスクリームを買って！",en:"Buy some ice cream!"},
