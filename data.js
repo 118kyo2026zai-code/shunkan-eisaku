@@ -60,7 +60,6 @@ const data = [
 {unit:"肯定文第三文型",ja:"私は新しいゲームを手に入れます。",en:"I get a new game."},
 {unit:"肯定文第三文型",ja:"私は歌を歌います。",en:"I sing a song."},
 {unit:"肯定文第三文型",ja:"私はお菓子を分けます。",en:"I share snacks."},
-{unit:"肯定文第三文型",ja:"私は自転車が欲しいです。",en:"I want a bike."},
 
     
 {unit:"肯定文第三文型",ja:"私は自転車に乗ります。",en:"I ride a bike."},
@@ -171,7 +170,6 @@ const data = [
 {unit:"疑問文第三文型",ja:"新しいゲームを手に入れますか？",en:"Do you get a new game?"},
 {unit:"疑問文第三文型",ja:"歌を歌いますか？",en:"Do you sing a song?"},
 {unit:"疑問文第三文型",ja:"お菓子を分けますか？",en:"Do you share snacks?"},
-{unit:"疑問文第三文型",ja:"自転車が欲しいですか？",en:"Do you want a bike?"},
     {unit:"疑問文第三文型",ja:"それを必要としますか？",en:"Do you need it?"},
 {unit:"疑問文第三文型",ja:"そう考えますか？",en:"Do you think so?"},
 {unit:"疑問文第三文型",ja:"プレゼントをあげますか？",en:"Do you give presents?"},
