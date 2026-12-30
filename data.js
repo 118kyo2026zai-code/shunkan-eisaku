@@ -639,46 +639,5 @@ const data = [
   ];
 
 
-/*主語＋be動詞＋形容詞肯定文*/
-
-/*主語＋be動詞＋形容詞否定文*/
-
-/*主語＋be動詞＋形容詞疑問文*/
-
-
-/*命令文*/
-{unit:"命令文",ja:"親切にして！",en:"Be kind!"},
-{unit:"命令文",ja:"悪い人にならないで！",en:"Don't be bad!"},
-
-/*主語＋be動詞＋形容詞肯定文*/
-
-
-/*命令文*/
-{unit:"命令文",ja:"準備して！",en:"Get ready!"},
-{unit:"命令文",ja:"ゆっくりにして！",en:"Slow down!"},
-
-/*主語＋be動詞＋形容詞否定文*/
-
-
-/*主語＋be動詞＋形容詞疑問文*/
-
-
-
-/*主語＋be動詞＋形容詞肯定文*/
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"この部屋には本がほとんどありません。",en:"Few books are in this room."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"この部屋にはたくさんの本があります。",en:"Many books are in this room."},
-
-
-/*主語＋be動詞＋形容詞疑問文*/
-{unit:"主語＋be動詞＋形容詞疑問文",ja:"この部屋には本がほとんどありませんか？",en:"Are few books in this room?"},
-
-/*主語＋be動詞＋形容詞肯定文*/
-
-
-/*主語＋be動詞＋形容詞否定文*/
-{unit:"主語＋be動詞＋形容詞否定文",ja:"この部屋にはたくさんの本はありません。",en:"Many books aren't in this room."},
-
-/*主語＋be動詞＋形容詞疑問文*/
-{unit:"主語＋be動詞＋形容詞疑問文",ja:"この部屋にはたくさんの本がありますか？",en:"Are many books in this room?"},
 
 
