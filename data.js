@@ -310,9 +310,7 @@ const data = [
 {unit:"命令文第三文型",ja:"ボールをけって！",en:"Kick the ball!"},
 {unit:"命令文",ja:"ドアをたたいて！",en:"Hit the door!"},
 {unit:"命令文第三文型",ja:"腕をかんで！",en:"Bite your arm!"},
-{unit:"命令文第三文型",ja:"腕を曲げて！",en:"Bend your arm!"},
-{unit:"命令文第三文型",ja:"紙を破って！",en:"Tear the paper!"},
-{unit:"命令文第三文型",ja:"それを理解して！",en:"Understand it!"},
+
 {unit:"命令文第三文型",ja:"チョコレートを買って！",en:"Buy a chocolate!"},
 {unit:"命令文",ja:"起きて！",en:"Wake up!"},
 
