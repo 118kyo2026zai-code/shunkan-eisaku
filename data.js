@@ -487,8 +487,32 @@ const data = [
 {unit:"主語＋be動詞＋形容詞肯定文",ja:"それは短いです。",en:"It is short."},
 {unit:"主語＋be動詞＋形容詞肯定文",ja:"あなたは経験や年齢が上です。",en:"You are senior."},
 {unit:"主語＋be動詞＋形容詞肯定文",ja:"あなたは経験や年齢が下です。",en:"You are junior."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"私は背が高いです。",en:"I am tall."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"あなたは空腹です。",en:"You are hungry."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"私は疲れています。",en:"I am tired."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"私は眠いです。",en:"I am sleepy."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは悪いです。",en:"It is bad."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"彼はうれしいです。",en:"He is happy."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"私は悲しいです。",en:"I am sad."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"あなたはいそがしいです。",en:"You are busy."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"彼は親切です。",en:"He is kind."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは最後です。",en:"It is last."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは最初です。",en:"This is first."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは私のお気に入りです。",en:"This is my favorite."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"私は運がよいです。",en:"I am lucky."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは運が悪いです。",en:"It is unlucky."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは本がたくさんあります。",en:"This has many books."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは本がほとんどありません。",en:"It has few books."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは主要なものです。",en:"This is important."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"私は準備ができています。",en:"I am ready."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは簡単です。",en:"This is easy."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは難しいです。",en:"It is difficult."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"これはゆっくりです。",en:"This is slow."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは速いです。",en:"It is fast."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"これはやわらかいです。",en:"This is soft."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"それはかたいです。",en:"It is hard."},
 
-
+    
     /*主語＋be動詞＋形容詞疑問文*/
 {unit:"主語＋be動詞＋形容詞疑問文",ja:"天気は晴れですか？",en:"Is it sunny?"},
 {unit:"主語＋be動詞＋形容詞疑問文",ja:"私は暑いですか？",en:"Am I hot?"},
@@ -526,7 +550,31 @@ const data = [
 {unit:"主語＋be動詞＋形容詞疑問文",ja:"それは短いですか？",en:"Is it short?"},
 {unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは経験や年齢が上ですか？",en:"Are you senior?"},
 {unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは経験や年齢が下ですか？",en:"Are you junior?"},
-
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは背が高いですか？",en:"Are you tall?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは空腹ですか？",en:"Are you hungry?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは疲れていますか？",en:"Are you tired?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは眠いですか？",en:"Are you sleepy?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"それは悪いですか？",en:"Is it bad?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"彼はうれしいですか？",en:"Is he happy?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは悲しいですか？",en:"Are you sad?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたはいそがしいですか？",en:"Are you busy?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"彼は親切ですか？",en:"Is he kind?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"それは最後ですか？",en:"Is it last?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"これは最初ですか？",en:"Is this first?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"これはあなたのお気に入りですか？",en:"Is this your favorite?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは運がよいですか？",en:"Are you lucky?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"それは運が悪いですか？",en:"Is it unlucky?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"これは本がたくさんありますか？",en:"Does this have many books?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"それは本がほとんどありませんか？",en:"Does it have few books?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"これは重要ですか？",en:"Is this important?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"あなたは準備ができていますか？",en:"Are you ready?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"これは簡単ですか？",en:"Is this easy?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"それは難しいですか？",en:"Is it difficult?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"これはゆっくりですか？",en:"Is this slow?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"それは速いですか？",en:"Is it fast?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"これはやわらかいですか？",en:"Is this soft?"},
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"それはかたいですか？",en:"Is it hard?"},
+    
     /*主語＋be動詞＋形容詞否定文*/
 {unit:"主語＋be動詞＋形容詞否定文",ja:"天気は晴れではありません。",en:"It is not sunny."},
 {unit:"主語＋be動詞＋形容詞否定文",ja:"私は暑くありません。",en:"I am not hot."},
@@ -564,8 +612,73 @@ const data = [
 {unit:"主語＋be動詞＋形容詞否定文",ja:"それは短くありません。",en:"It is not short."},
 {unit:"主語＋be動詞＋形容詞否定文",ja:"あなたは経験や年齢が上ではありません。",en:"You are not senior."},
 {unit:"主語＋be動詞＋形容詞否定文",ja:"あなたは経験や年齢が下ではありません。",en:"You are not junior."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"私は背が高くありません。",en:"I'm not tall."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"あなたは空腹ではありません。",en:"You aren't hungry."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"私は疲れていません。",en:"I'm not tired."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"私は眠くありません。",en:"I'm not sleepy."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"それは悪くありません。",en:"It isn't bad."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"彼はうれしくありません。",en:"He isn't happy."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"私は悲しくありません。",en:"I'm not sad."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"あなたはいそがしくありません。",en:"You aren't busy."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"彼は親切ではありません。",en:"He isn't kind."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"それは最後ではありません。",en:"It isn't last."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"これは最初ではありません。",en:"This isn't first."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"これは私のお気に入りではありません。",en:"This isn't my favorite."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"私は運がよくありません。",en:"I'm not lucky."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"それは運が悪くありません。",en:"It isn't unlucky."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"これは本がたくさんありません。",en:"This doesn't have many books."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"それは本がほとんどありません。",en:"It doesn't have many books."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"これは重要ではありません。",en:"This isn't important."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"私は準備ができていません。",en:"I'm not ready."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"これは簡単ではありません。",en:"This isn't easy."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"それは難しくありません。",en:"It isn't difficult."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"これはゆっくりではありません。",en:"This isn't slow."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"それは速くありません。",en:"It isn't fast."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"これはやわらかくありません。",en:"This isn't soft."},
+{unit:"主語＋be動詞＋形容詞否定文",ja:"それはかたくありません。",en:"It isn't hard."},
   ];
 
 
+/*主語＋be動詞＋形容詞肯定文*/
+
+/*主語＋be動詞＋形容詞否定文*/
+
+/*主語＋be動詞＋形容詞疑問文*/
+
+
+/*命令文*/
+{unit:"命令文",ja:"親切にして！",en:"Be kind!"},
+{unit:"命令文",ja:"悪い人にならないで！",en:"Don't be bad!"},
+
+/*主語＋be動詞＋形容詞肯定文*/
+
+
+/*命令文*/
+{unit:"命令文",ja:"準備して！",en:"Get ready!"},
+{unit:"命令文",ja:"ゆっくりにして！",en:"Slow down!"},
+
+/*主語＋be動詞＋形容詞否定文*/
+
+
+/*主語＋be動詞＋形容詞疑問文*/
+
+
+
+/*主語＋be動詞＋形容詞肯定文*/
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"この部屋には本がほとんどありません。",en:"Few books are in this room."},
+{unit:"主語＋be動詞＋形容詞肯定文",ja:"この部屋にはたくさんの本があります。",en:"Many books are in this room."},
+
+
+/*主語＋be動詞＋形容詞疑問文*/
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"この部屋には本がほとんどありませんか？",en:"Are few books in this room?"},
+
+/*主語＋be動詞＋形容詞肯定文*/
+
+
+/*主語＋be動詞＋形容詞否定文*/
+{unit:"主語＋be動詞＋形容詞否定文",ja:"この部屋にはたくさんの本はありません。",en:"Many books aren't in this room."},
+
+/*主語＋be動詞＋形容詞疑問文*/
+{unit:"主語＋be動詞＋形容詞疑問文",ja:"この部屋にはたくさんの本がありますか？",en:"Are many books in this room?"},
 
 
