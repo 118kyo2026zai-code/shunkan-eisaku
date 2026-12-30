@@ -188,7 +188,7 @@ const data = [
 {unit:"疑問文第三文型",ja:"シャツを着ますか？",en:"Do you wear a shirt?"},
 {unit:"疑問文第三文型",ja:"ボールを投げますか？",en:"Do you throw the ball?"},
 {unit:"疑問文第三文型",ja:"リンゴを切りますか？",en:"Do you cut the apple?"},
-{unit:"疑問文第三文型",ja:"本を探しますか？",en:"Do you serach the book?"},
+{unit:"疑問文第三文型",ja:"本を探しますか？",en:"Do you search the book?"},
 {unit:"疑問文第三文型",ja:"それを隠しますか？",en:"Do you hide it?"},
 {unit:"疑問文第三文型",ja:"おもちゃを修理しますか？",en:"Do you fix the toy?"},
 {unit:"疑問文第三文型",ja:"プレゼントを渡しますか？",en:"Do you pass the present?"},
