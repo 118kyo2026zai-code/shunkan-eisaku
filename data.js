@@ -147,7 +147,7 @@ const data = [
 
 {unit:"疑問文第三文型",ja:"あなたはお茶を飲みますか",en:"Do you drink tea?"},
 
-{unit:"疑問文第三文型",ja:"私はそのドアを開けますか",en:"Do we open the door?"},    
+{unit:"疑問文第三文型",ja:"私はそのドアを開けますか",en:"Do I open the door?"},    
 
 {unit:"疑問文第三文型",ja:"あなたは朝食を食べますか",en:"Do you eat breakfast?"}, 
 
