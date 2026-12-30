@@ -501,16 +501,8 @@ const data = [
 {unit:"主語＋be動詞＋形容詞肯定文",ja:"これは私のお気に入りです。",en:"This is my favorite."},
 {unit:"主語＋be動詞＋形容詞肯定文",ja:"私は運がよいです。",en:"I am lucky."},
 {unit:"主語＋be動詞＋形容詞肯定文",ja:"それは運が悪いです。",en:"It is unlucky."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは本がたくさんあります。",en:"This has many books."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは本がほとんどありません。",en:"It has few books."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは主要なものです。",en:"This is important."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"私は準備ができています。",en:"I am ready."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"これは簡単です。",en:"This is easy."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは難しいです。",en:"It is difficult."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"これはゆっくりです。",en:"This is slow."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"それは速いです。",en:"It is fast."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"これはやわらかいです。",en:"This is soft."},
-{unit:"主語＋be動詞＋形容詞肯定文",ja:"それはかたいです。",en:"It is hard."},
+
+
 
     
     /*主語＋be動詞＋形容詞疑問文*/
